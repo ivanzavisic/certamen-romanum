@@ -7,7 +7,7 @@ import { openChannel } from './net.js';
 import { log } from './log.svelte.js';
 
 export const TARGET = 10; // first to 10 wins; 10-10 => sudden death
-export const QUESTION_MS = 10_000;
+export const QUESTION_MS = 15_000;
 export const REVEAL_MS = 4_000;
 export const COUNTDOWN_MS = 3_000;
 export const VOTE_MS = 12_000;
